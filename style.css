@@ -88,6 +88,109 @@ body {
   text-align: center;
 }
 
+/* Front page: full-screen hero over a looping background video */
+.front {
+  position: relative;
+  z-index: 1001; /* covers the fixed TOC until scrolled past */
+  height: 100vh;
+  height: 100svh;
+  min-height: 560px;
+  margin: -60px -30px 100px; /* cancels the body padding */
+  overflow: hidden;
+  background: #0b0c0e;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+.front-bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.front-shade {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(180deg, rgba(10, 10, 12, 0.58) 0%, rgba(10, 10, 12, 0.38) 42%, rgba(10, 10, 12, 0.74) 100%);
+}
+.front-inner {
+  position: relative;
+  color: #fff;
+  padding: 0 24px;
+}
+.front-title {
+  font-family: 'Playfair Display', serif;
+  font-weight: 700;
+  font-size: clamp(72px, 11vw, 150px);
+  line-height: 0.95;
+  letter-spacing: -2px;
+  margin: 0;
+  text-shadow: 0 8px 36px rgba(0, 0, 0, 0.45);
+}
+.front-sub {
+  font-size: clamp(20px, 2.4vw, 32px);
+  line-height: 1.25;
+  margin: 18px 0 34px;
+  text-shadow: 0 4px 20px rgba(0, 0, 0, 0.55);
+}
+.front-links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 10px;
+}
+.front-links a {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  padding: 9px 20px;
+  border-radius: 999px;
+  font-size: 17px;
+  color: #fff;
+  text-decoration: none;
+  background: rgba(255, 255, 255, 0.12);
+  border: 1px solid rgba(255, 255, 255, 0.4);
+  -webkit-backdrop-filter: blur(6px);
+  backdrop-filter: blur(6px);
+  transition: background 0.2s ease;
+}
+.front-links a:hover {
+  color: #fff;
+  text-decoration: none;
+  background: rgba(255, 255, 255, 0.24);
+}
+.front-links a.primary {
+  color: #1b1b1b;
+  background: #fffefa;
+  border-color: #fffefa;
+}
+.front-links a.primary:hover {
+  color: #1b1b1b;
+  background: #fff;
+}
+.front-scroll {
+  position: absolute;
+  left: 50%;
+  bottom: 24px;
+  transform: translateX(-50%);
+  color: rgba(255, 255, 255, 0.78);
+  font-family: 'Roboto Mono', monospace;
+  font-size: 12px;
+  letter-spacing: 0.16em;
+  line-height: 1.8;
+  text-transform: uppercase;
+  text-decoration: none;
+}
+.front-scroll:hover {
+  color: #fff;
+}
+@media (prefers-reduced-motion: reduce) {
+  .front-bg { display: none; }
+  .front { background: #0b0c0e url('assets/egox_hero_poster.jpg') center / cover no-repeat; }
+}
+
 /* New style for authors */
 .authors {
   font-family: 'Roboto Mono', monospace;

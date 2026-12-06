@@ -11,7 +11,7 @@
   <link rel="stylesheet" href="./css/bulma.min.css">
   <link rel="stylesheet"
         href="https://cdn.jsdelivr.net/gh/jpswalsh/academicons@1/css/academicons.min.css">
-  <link rel="stylesheet" href="style.css?v=20261112-1">
+  <link rel="stylesheet" href="style.css?v=20261205-1">
   <link rel="stylesheet" href="results.css?v=20261030-2">
   <link rel="stylesheet" href="gallery.css?v=20261012-3">
   <link rel="stylesheet" href="embodiments.css?v=20261004-7">
@@ -19,6 +19,28 @@
   <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
 </head>
 <body>
+  <!-- Front page -->
+  <header class="front">
+    <video class="front-bg" autoplay muted loop playsinline preload="auto" poster="./assets/egox_hero_poster.jpg" aria-hidden="true">
+      <source src="./videos/egox_hero_bg.mp4" type="video/mp4">
+    </video>
+    <div class="front-shade"></div>
+    <div class="front-inner">
+      <h1 class="front-title">EgoX</h1>
+      <p class="front-sub">Egocentric Cross-Embodiment Manipulation<br>with Embodiment Dreaming</p>
+      <div class="front-links">
+        <a class="primary" href="./assets/egox.pdf" target="_blank"><i class="fas fa-file-pdf"></i>Paper</a>
+        <a href="https://arxiv.org/abs/2611.16728" target="_blank"><i class="ai ai-arxiv"></i>arXiv</a>
+        <a href="https://github.com/egox-dream/egox" target="_blank"><i class="fab fa-github"></i>Code</a>
+        <a href="https://huggingface.co/datasets/binghong0727/egox" target="_blank"><i class="fas fa-database"></i>Dataset</a>
+        <a href="https://youtu.be/DRBQOCBXF8E" target="_blank"><i class="fab fa-youtube"></i>Video</a>
+        <a href="https://x.com/yaru_niu/status/2120891630538358940" target="_blank"><i class="fab fa-x-twitter"></i>Summary</a>
+      </div>
+    </div>
+    <a class="front-scroll" href="#paper">Scroll to explore<br><i class="fas fa-chevron-down"></i></a>
+  </header>
+  <!-- End Front page -->
+
   <div class="toc">
     <h3>Content</h3>
     <hr>
@@ -41,10 +63,7 @@
     </ul>
   </div>
 
-  <div class="main-content">
-    <div class="hero-text">EgoX</div>
-    <div class="sub-hero-text">Egocentric Cross-Embodiment Manipulation<br>with Embodiment Dreaming</div>
-
+  <div class="main-content" id="paper">
     <!-- Authors -->
     <div class="authors">
       <span class="name"><a href="https://yaruniu.com/" target="_blank">Yaru Niu</a><sup>1,*,&dagger;</sup>,</span> <span class="name"><a href="https://wudicbh.github.io/" target="_blank">Binghong Chen</a><sup>1,*,&Dagger;</sup>,</span> <span class="name"><a href="https://www.chad-yao.com/" target="_blank">Changwei Yao</a><sup>1,*</sup>,</span> <span class="name"><a href="https://shangtaoli.github.io/" target="_blank">Shangtao Li</a><sup>1,*</sup>,</span> <span class="name"><a href="https://zhenlong0808.github.io/" target="_blank">Zhenlong Fang</a><sup>4</sup>,</span>
@@ -57,60 +76,6 @@
       <span><span class="name"><sup>*</sup>Co-first authors</span>&emsp;<span class="name"><sup>&dagger;</sup>Project lead</span>&emsp;<span class="name"><sup>&Dagger;</sup>Project co-lead</span></span>
     </div>
     <!-- End Authors -->
-
-    <!-- Links -->
-    <div class="column has-text-centered">
-      <div class="publication-links">
-        <!-- PDF Link -->
-        <span class="link-block">
-          <a href="./assets/egox.pdf" target="_blank"
-             class="external-link button is-normal is-rounded is-dark">
-            <span class="icon"><i class="fas fa-file-pdf"></i></span>
-            <span>Paper</span>
-          </a>
-        </span>
-        <!-- arXiv Link -->
-        <span class="link-block">
-          <a href="https://arxiv.org/abs/2611.16728" target="_blank"
-             class="external-link button is-normal is-rounded is-dark">
-            <span class="icon"><i class="ai ai-arxiv"></i></span>
-            <span>arXiv</span>
-          </a>
-        </span>
-        <!-- Code Link -->
-        <span class="link-block">
-          <a href="https://github.com/egox-dream/egox" target="_blank"
-             class="external-link button is-normal is-rounded is-dark">
-            <span class="icon"><i class="fab fa-github"></i></span>
-            <span>Code</span>
-          </a>
-        </span>
-        <!-- Dataset Link -->
-        <span class="link-block">
-          <a href="https://huggingface.co/datasets/binghong0727/egox" target="_blank"
-             class="external-link button is-normal is-rounded is-dark">
-            <span class="icon"><i class="fas fa-database"></i></span>
-            <span>Dataset</span>
-          </a>
-        </span>
-        <!-- Video Link -->
-        <span class="link-block">
-          <a href="https://youtu.be/DRBQOCBXF8E" target="_blank"
-             class="external-link button is-normal is-rounded is-dark">
-            <span class="icon"><i class="fab fa-youtube"></i></span>
-            <span>Video</span>
-          </a>
-        </span>
-        <!-- X Summary Link -->
-        <span class="link-block">
-          <a href="https://x.com/yaru_niu/status/2120891630538358940" target="_blank"
-             class="external-link button is-normal is-rounded is-dark">
-            <span class="icon"><i class="fab fa-x-twitter"></i></span>
-            <span>Summary</span>
-          </a>
-        </span>
-      </div>
-    </div>
 
     <!-- Teaser video -->
     <div class="column has-text-centered">
