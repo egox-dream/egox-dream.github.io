@@ -6,7 +6,7 @@
   <title>EgoX: Egocentric Cross-Embodiment Manipulation with Embodiment Dreaming</title>
   <meta name="description" content="EgoX learns manipulation across human, simulated, and heterogeneous robot embodiments using MED and embodiment dreaming.">
   <meta property="og:title" content="EgoX: Egocentric Cross-Embodiment Manipulation with Embodiment Dreaming">
-  <meta property="og:description" content="A unified framework for cross-embodiment manipulation across six embodiments and five tasks.">
+  <meta property="og:description" content="A unified framework for cross-embodiment manipulation across six robot embodiments and five tasks.">
   <link rel="icon" href="./assets/favicon.svg?v=2" type="image/svg+xml">
   <link rel="stylesheet" href="./css/bulma.min.css">
   <link rel="stylesheet"
@@ -80,7 +80,7 @@
     <!-- Teaser video -->
     <div class="column has-text-centered">
       <div class="better-video-frame">
-        <video src="./videos/egox_teaser_v3_720p.mp4" poster="./assets/egox_teaser_poster.jpg" width="1280" height="720" controls preload="none" playsinline></video>
+        <video src="./videos/egox_teaser_v4_720p.mp4" poster="./assets/egox_teaser_poster.jpg" width="1280" height="720" controls preload="none" playsinline></video>
       </div>
     </div>
 
@@ -151,7 +151,7 @@
     <section class="mv-block" id="method-outputs" aria-labelledby="mv-outputs-title">
       <p class="mv-kicker"><span class="mv-num">03</span>Shared trunk, modular outputs</p>
       <h3 id="mv-outputs-title">One shared trunk, an expert for each output</h3>
-      <p class="mv-lead">The shared trunk fuses the tokens of every embodiment. Each embodiment decodes the trunk output with its own action expert for each action modality it controls, so every body keeps its own control interface while the trunk is shared.</p>
+      <p class="mv-lead">The shared trunk fuses each embodiment's tokens. Each embodiment decodes the trunk output with its own action expert for each action modality it controls, so every body keeps its own control interface while the trunk is shared.</p>
       <figure class="mv-card mv-outputs">
         <div class="mv-toolbar">
           <button class="mv-play" type="button" aria-pressed="true" aria-label="Pause the walkthrough">
@@ -288,7 +288,7 @@
       <div class="rollouts-heading">
         <div>
           <h2>Policy rollouts</h2>
-          <p>Across all tasks and embodiments, we show successful rollouts of MED with pretraining, illustrating each task setup and what the method can do. On R1Lite-Gripper Kitchen-Bread, we also compare it with MED without pretraining, &pi;<sub>0.5</sub>, and ACT, marking each rollout as a success or failure. All videos are played at 1&times; speed.</p>
+          <p>Across all tasks and embodiments, we show successful rollouts of MED with pretraining, illustrating each task setup and what the method can do. On R1Lite-Gripper Kitchen-Bread, we also compare it with MED without pretraining, &pi;<sub>0.5</sub>, and ACT, marking each rollout as a success or failure. The gallery also includes egocentric human demonstrations, which are used only for pretraining. All videos are played at 1&times; speed.</p>
         </div>
         <button id="compareMethods" class="gallery-filter compare-methods" type="button" aria-pressed="false" hidden>Compare methods</button>
       </div>
@@ -492,7 +492,7 @@
 
     <section class="rs-block" id="results-modular" aria-labelledby="results-modular-title">
       <div class="rs-head"><span class="rs-num">4</span><h3 id="results-modular-title">Does modular design enhance cross-embodiment transfer?</h3></div>
-      <p class="rs-lead">We compare MED with a coarse variant that uses one tokenizer for all camera views, one for concatenated pose and proprioceptive streams, and one action expert for all action modalities within each embodiment, keeping the image encoders, shared trunk, embodiment dreaming, training objective, and token budgets unchanged. After pretraining, modular MED matches or exceeds the coarse variant in every ID and OOD setting. Both variants benefit from pretraining on Z1-Tool, but pretraining reduces the coarse variant's performance on xArm7-Dex4 Scoop and both simulated kitchen tasks, whereas modular MED improves in most settings and avoids these large drops.</p>
+      <p class="rs-lead">We compare MED with a coarse variant that uses one cross-attention aggregator for all camera views, one tokenizer for concatenated pose and proprioceptive streams, and one action expert for all action modalities within each embodiment, keeping the image encoders, shared trunk, embodiment dreaming, training objective, and token budgets unchanged. After pretraining, modular MED matches or exceeds the coarse variant in every ID and OOD setting. Both variants benefit from pretraining on Z1-Tool, but pretraining reduces the coarse variant's performance on xArm7-Dex4 Scoop and both simulated kitchen tasks, whereas modular MED improves in most settings and avoids these large drops.</p>
       <figure class="rs-figure">
         <div class="rs-legend" id="coarseLegend"></div>
         <div class="rs-coarse rs-anim" id="coarseChart" role="img" aria-label="ID and OOD task progress score of modular MED and its coarse variant, without and with pretraining, on Z1-Tool Scoop, xArm7-Dex4 Scoop, and G1-Sim-Dex3 Kitchen-Bread and Kitchen-Cleanup"></div>

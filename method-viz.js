@@ -828,8 +828,8 @@
       { kind: 'sweep', ms: BODIES.length * STOP_MS + 700,
         text: 'Each embodiment decodes every action modality with its own expert: one for Z1-Tool, six for each G1.' },
       { kind: 'act', act: 'wristR', ms: 4600,
-        text: 'Right-wrist targets in ℱ<sub>ego</sub> come from seven experts, one per embodiment; a single-arm ' +
-              'robot\'s wrist is its right wrist.' },
+        text: 'All seven embodiments share the right-wrist modality, with targets in ℱ<sub>ego</sub>, but each ' +
+              'decodes it with its own expert.' },
       { kind: 'act', act: 'vel', ms: 4400,
         text: 'Velocity commands, in ℱ<sub>root</sub>, have experts only on G1-Dex5, G1-Sim-Dex3, and R1Lite-Gripper.' },
       { kind: 'body', body: 'g1-sim-dex3', ms: 6400,
