@@ -238,6 +238,45 @@ body {
 }
 /* End new style */
 
+/* Institution logos (grey versions, same order as the affiliations) */
+.logos {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 14px 26px;
+  margin: 0 0 30px;
+}
+.logos img {
+  display: block;
+  width: auto;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+}
+.logos .logo-cmu { height: 19px; }
+.logos .logo-bosch { height: 25px; }
+.logos .logo-uta { height: 34px; }
+.logos .logo-berkeley { height: 24px; }
+.logos .logo-nvidia { height: 23px; }
+.logo-sep {
+  width: 1px;
+  height: 28px;
+  background: rgba(0, 0, 0, 0.14);
+}
+@media (max-width: 900px) {
+  .logos { gap: 14px 22px; }
+  .logo-sep { display: none; }
+}
+@media (max-width: 560px) {
+  .logos { gap: 12px 18px; margin-bottom: 24px; }
+  .logos .logo-cmu { height: 15px; }
+  .logos .logo-bosch { height: 20px; }
+  .logos .logo-uta { height: 27px; }
+  .logos .logo-berkeley { height: 19px; }
+  .logos .logo-nvidia { height: 18px; }
+}
+
 .tagline {
   font-family: 'Playfair Display', serif;
   font-weight: bold;
